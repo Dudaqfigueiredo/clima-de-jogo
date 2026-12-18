@@ -1,56 +1,152 @@
-# Welcome to your Expo app 👋
+# ⚽ Clima de Jogo
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
-## Get started
+## 📱 About the Project
 
-1. Install dependencies
+Clima de Jogo is a mobile application designed for Flamengo fans,
+bringing football match information and weather forecasts together
+in a single experience.
 
-   ```bash
-   npm install
-   ```
+The application helps supporters prepare for matchday by providing
+information about upcoming matches, stadium locations, weather
+conditions, and countdowns.
 
-2. Start the app
+The project was developed as part of a Computer Engineering
+academic project, combining mobile development, external API
+integration, authentication, and reusable UI components.
 
-   ```bash
-   npx expo start
-   ```
+## ✨ Features
 
-In the output, you'll find options to open the app in a
+- Upcoming Flamengo match information
+- Opponent, stadium, date, and match time
+- Countdown to the next match
+- Weather forecasts for the match location
+- Temperature and weather conditions
+- Matchday recommendations
+- User registration and authentication
+- Flamengo-inspired visual identity
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 🚀 Technologies
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+| Technology | Purpose |
+|------------|---------|
+| React Native | Mobile application development |
+| Expo | Development and build environment |
+| TypeScript | Static typing |
+| Expo Router | File-based navigation |
+| Firebase | Authentication and backend integration |
+| AsyncStorage | Local data persistence |
 
-## Get a fresh project
+## 🌐 External APIs
 
-When you're ready, run:
+The application integrates external services to retrieve
+football match information, geographical data, and
+weather forecasts.
 
-```bash
-npm run reset-project
+## 🏗️ Project Structure
+
+```text
+clima-de-jogo/
+├── assets/
+│   ├── images/
+│   └── teams/
+├── src/
+│   ├── app/
+│   ├── components/
+│   ├── config/
+│   ├── constants/
+│   ├── services/
+│   └── utils/
+├── app.json
+├── eas.json
+├── package.json
+└── tsconfig.json
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+The project follows a modular structure, separating
+application screens, reusable components, external
+services, configuration, and utility functions.
 
-### Other setup steps
+## ⚙️ Getting Started
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+### Prerequisites
 
-## Learn more
+- Node.js
+- npm
+- Git
+- Android device or emulator
+- Firebase project configuration
 
-To learn more about developing your project with Expo, look at the following resources:
+### Installation
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+Clone the repository:
 
-## Join the community
+```bash
+git clone https://github.com/Dudaqfigueiredo/clima-de-jogo.git
+```
 
-Join our community of developers creating universal apps.
+Navigate to the project directory:
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+```bash
+cd clima-de-jogo
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Configure the required Firebase and external API settings
+before running the application.
+
+### Running the Application
+
+```bash
+npx expo start
+```
+
+A development build may be required for features that
+depend on native modules, such as Google Sign-In.
+
+## 🎯 Project Objectives
+
+- Develop a mobile application using React Native.
+- Integrate external APIs and process dynamic data.
+- Implement user authentication.
+- Create reusable UI components.
+- Apply modular software architecture.
+- Deliver a user-centered mobile experience.
+
+## 🔮 Future Improvements
+
+- Match reminder notifications
+- Expanded match statistics
+- Support for additional football teams
+- Offline data caching
+- Automated testing
+- CI/CD integration
+
+## 👩‍💻 Author
+
+**Maria Eduarda Figueiredo**
+
+Software Engineer | Computer Engineering Student
+
+[GitHub](https://github.com/Dudaqfigueiredo)
+
+## 📄 License
+
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
+
+## ⚠️ Disclaimer
+
+This is an independent academic and portfolio project.
+It is not affiliated with or endorsed by Clube de Regatas
+do Flamengo.
