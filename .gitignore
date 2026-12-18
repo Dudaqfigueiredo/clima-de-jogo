@@ -41,3 +41,30 @@ example
 # generated native folders
 /ios
 /android
+
+# Local development
+node_modules/
+.expo/
+dist/
+.vscode/
+
+# AI tooling
+.agents/
+.claude/
+skills-lock.json
+
+# Environment and configuration
+.env
+.env.*
+!.env.example
+google-services.json
+
+# Local backups
+*.zip
+
+# Credentials
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
